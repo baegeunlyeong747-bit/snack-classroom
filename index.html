@@ -38,7 +38,7 @@ textarea{min-height:85px}#status{min-height:1.5em;margin:10px 0;color:#773356}
 <section id="board" hidden><div class="galleryBar"><h2>우리 반 기록 <span id="count"></span></h2><button id="refresh">새로고침</button></div><div id="records"></div></section>
 </div><p id="status" role="status"></p></main>
 <script>
-const API_URL = './api/records'; // 별도 서버를 쓰면 전체 API 주소로 바꾸세요.
+const API_URL = 'https://snack-label-classroom.verbalcupcake4.chatgpt.site/api/records';
 const labels = ["총 내용량 (g)","열량 (kcal)","나트륨 (mg)","탄수화물 (g)","당류 (g)","지방 (g)","트랜스지방 (g)","포화지방 (g)","콜레스테롤 (mg)","단백질 (g)"];
 const find = id => document.getElementById(id);
 const room = location.hash.slice(1);
